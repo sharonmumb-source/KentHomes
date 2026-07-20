@@ -765,3 +765,1602 @@ EXTRA SMALL PHONES
 }
 
 }
+/*====================================================
+RESPONSIVE.CSS
+PART 4
+PROPERTIES PAGE
+====================================================*/
+
+
+/*=========================
+TABLETS
+==========================*/
+
+@media (max-width:1200px){
+
+
+/* Properties Hero */
+
+.properties-hero{
+
+    padding:160px 6% 100px;
+
+}
+
+
+.properties-hero h1{
+
+    font-size:52px;
+
+}
+
+
+/* Hero Stats */
+
+.hero-stats{
+
+    max-width:100%;
+
+}
+
+
+/* Search */
+
+.property-search{
+
+    padding:0 6%;
+
+}
+
+
+.search-form{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+/* Property Cards */
+
+.properties-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+/* Why Choose */
+
+.why-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+}
+
+
+
+/*=========================
+MOBILE TABLETS
+==========================*/
+
+
+@media (max-width:768px){
+
+
+
+/* Properties Hero */
+
+.properties-hero{
+
+    min-height:90vh;
+
+    padding:130px 5% 80px;
+
+    text-align:center;
+
+}
+
+
+
+.properties-hero-content{
+
+    max-width:100%;
+
+}
+
+
+
+.properties-hero h1{
+
+    font-size:40px;
+
+}
+
+
+
+.properties-hero p{
+
+    font-size:16px;
+
+}
+
+
+
+/* Hero Buttons */
+
+.properties-hero .hero-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+
+.properties-hero .btn{
+
+    width:100%;
+
+    max-width:300px;
+
+}
+
+
+
+/* Hero Stats */
+
+.hero-stats{
+
+    grid-template-columns:1fr;
+
+    gap:15px;
+
+}
+
+
+
+.hero-stats .stat{
+
+    padding:22px;
+
+}
+
+
+
+/* Search Card */
+
+
+.property-search{
+
+    margin-top:-40px;
+
+    padding:0 5%;
+
+}
+
+
+
+.search-card{
+
+    padding:30px 20px;
+
+}
+
+
+
+.search-header h2{
+
+    font-size:30px;
+
+}
+
+
+
+.search-form{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.search-button .btn{
+
+    width:100%;
+
+}
+
+
+
+/* Property Sections */
+
+
+.properties-section,
+.all-properties,
+.why-choose{
+
+    padding:70px 5%;
+
+}
+
+
+
+.section-header h2{
+
+    font-size:32px;
+
+}
+
+
+
+/* Property Grid */
+
+
+.properties-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+/* Property Image */
+
+.property-image{
+
+    height:230px;
+
+}
+
+
+
+/* Property Content */
+
+
+.property-content{
+
+    padding:25px;
+
+}
+
+
+
+.property-content h3{
+
+    font-size:21px;
+
+}
+
+
+
+.property-features{
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+
+
+/* Why Cards */
+
+
+.why-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.why-card{
+
+    padding:35px 25px;
+
+}
+
+
+
+/* CTA */
+
+
+.properties-cta{
+
+    padding:90px 5%;
+
+}
+
+
+
+.cta-content h2{
+
+    font-size:34px;
+
+}
+
+
+
+.cta-content p{
+
+    font-size:15px;
+
+}
+
+
+
+.cta-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+
+.cta-buttons .btn{
+
+    width:100%;
+
+    max-width:300px;
+
+}
+
+
+
+}
+
+
+
+
+
+/*=========================
+SMALL PHONES
+==========================*/
+
+
+@media(max-width:576px){
+
+
+.properties-hero h1{
+
+    font-size:30px;
+
+}
+
+
+
+.properties-hero .hero-badge{
+
+    font-size:12px;
+
+    padding:10px 16px;
+
+}
+
+
+
+.hero-stats h2{
+
+    font-size:30px;
+
+}
+
+
+
+.search-card{
+
+    border-radius:18px;
+
+}
+
+
+
+.search-header p{
+
+    font-size:14px;
+
+}
+
+
+
+.property-image{
+
+    height:210px;
+
+}
+
+
+
+.property-content{
+
+    padding:20px;
+
+}
+
+
+
+.property-price{
+
+    font-size:21px;
+
+}
+
+
+
+.property-features span{
+
+    font-size:14px;
+
+}
+
+
+
+.why-icon{
+
+    width:65px;
+
+    height:65px;
+
+    font-size:26px;
+
+}
+
+
+
+.cta-content h2{
+
+    font-size:28px;
+
+}
+
+
+
+}
+PART 5
+PROPERTY DETAILS PAGE
+@media (max-width:1200px){
+
+.property-details-hero{
+    padding:160px 6% 100px;
+}
+
+.property-details-content h1{
+    font-size:52px;
+}
+
+.property-summary{
+    gap:15px;
+}
+
+.gallery-wrapper{
+    grid-template-columns:1fr;
+}
+
+.gallery-main img{
+    min-height:500px;
+}
+
+.gallery-grid{
+    grid-template-columns:repeat(4,1fr);
+}
+
+.gallery-grid img{
+    height:180px;
+}
+
+}
+@media (max-width:768px){
+
+.property-details-hero{
+    min-height:90vh;
+    padding:130px 5% 80px;
+    text-align:center;
+}
+
+.property-details-content{
+    max-width:100%;
+}
+
+.property-details-content h1{
+    font-size:40px;
+}
+
+.property-price{
+    font-size:34px;
+}
+
+.property-location{
+    justify-content:center;
+}
+
+.property-summary{
+    justify-content:center;
+    gap:15px;
+}
+
+.property-summary span{
+    width:100%;
+    justify-content:center;
+}
+
+.property-details-content .hero-buttons{
+    flex-direction:column;
+    align-items:center;
+}
+
+.property-details-content .btn{
+    width:100%;
+    max-width:300px;
+}
+
+/* Gallery */
+
+.property-gallery{
+    padding:80px 5%;
+}
+
+.gallery-wrapper{
+    gap:20px;
+}
+
+.gallery-main img{
+    min-height:350px;
+}
+
+.gallery-grid{
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.gallery-grid img{
+    height:150px;
+}
+
+}
+@media (max-width:576px){
+
+.property-details-content h1{
+    font-size:30px;
+}
+
+.property-details-content .hero-badge{
+    font-size:12px;
+    padding:10px 16px;
+}
+
+.property-price{
+    font-size:28px;
+}
+
+.property-summary span{
+    font-size:14px;
+    padding:12px 16px;
+}
+
+.gallery-main img{
+    min-height:280px;
+}
+
+.gallery-grid img{
+    height:120px;
+}
+
+}
+.property-info-grid{
+    grid-template-columns:1fr;
+}
+
+.features-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+.property-information{
+    padding:80px 5%;
+}
+
+.property-description h2{
+    font-size:32px;
+}
+
+.property-specifications{
+    padding:30px;
+}
+
+.features-grid{
+    grid-template-columns:1fr;
+}
+
+.property-features-box{
+    padding:35px 25px;
+}
+.property-description h2{
+    font-size:28px;
+}
+
+.property-description p{
+    font-size:15px;
+}
+
+.property-specifications{
+    padding:25px;
+}
+
+.property-features-box h2{
+    font-size:28px;
+}
+.agent-wrapper{
+    grid-template-columns:1fr;
+}
+.property-agent{
+    padding:80px 5%;
+}
+
+.viewing-form{
+    padding:35px;
+}
+
+.viewing-form h2{
+    font-size:32px;
+}
+
+.input-group{
+    grid-template-columns:1fr;
+}
+
+.viewing-form button{
+    width:100%;
+}
+
+.agent-card{
+    padding:35px;
+}
+.agent-card img{
+    width:140px;
+    height:140px;
+}
+
+.agent-card h3{
+    font-size:24px;
+}
+
+.viewing-form{
+    padding:25px;
+}
+
+.viewing-form h2{
+    font-size:28px;
+}
+.location-wrapper{
+    grid-template-columns:1fr;
+}
+
+.property-map iframe{
+    height:500px;
+}
+.property-location{
+    padding:80px 5%;
+}
+
+.location-info h3{
+    font-size:28px;
+}
+
+.property-map iframe{
+    height:400px;
+}
+.location-info h3{
+    font-size:24px;
+}
+
+.nearby-item{
+    padding:16px;
+}
+
+.nearby-item i{
+    width:48px;
+    height:48px;
+    font-size:18px;
+}
+
+.property-map iframe{
+    height:320px;
+}
+.similar-properties .properties-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+.similar-properties{
+    padding:80px 5%;
+}
+
+.similar-properties .properties-grid{
+    grid-template-columns:1fr;
+}
+.property-cta h2{
+
+    font-size:46px;
+
+}
+.property-cta{
+
+    padding:100px 5%;
+
+}
+
+.property-cta h2{
+
+    font-size:36px;
+
+}
+
+.property-cta p{
+
+    font-size:16px;
+
+}
+
+.property-cta .cta-buttons{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.property-cta .btn{
+
+    width:100%;
+    max-width:320px;
+
+}
+.property-cta{
+
+    padding:80px 20px;
+
+}
+
+.property-cta h2{
+
+    font-size:30px;
+
+}
+
+.property-cta p{
+
+    font-size:15px;
+
+}
+/*====================================================
+RESPONSIVE.CSS
+PART 6
+SERVICES PAGE
+====================================================*/
+
+
+/*=========================
+TABLETS
+==========================*/
+
+@media(max-width:1200px){
+
+
+/* Services Hero */
+
+.services-hero{
+
+    padding:160px 6% 100px;
+
+}
+
+
+.page-hero-content h1{
+
+    font-size:52px;
+
+}
+
+
+/* Services Grid */
+
+.services-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+.section-header h2{
+
+    font-size:36px;
+
+}
+
+
+}
+
+
+
+
+
+/*=========================
+MOBILE TABLETS
+==========================*/
+
+
+@media(max-width:768px){
+
+
+
+/* Services Hero */
+
+
+.services-hero{
+
+    min-height:85vh;
+
+    padding:130px 5% 80px;
+
+    text-align:center;
+
+}
+
+
+
+.page-hero-content{
+
+    max-width:100%;
+
+}
+
+
+
+.page-hero-content h1{
+
+    font-size:40px;
+
+}
+
+
+
+.page-hero-content p{
+
+    font-size:16px;
+
+}
+
+
+
+.services-hero .hero-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+
+.services-hero .btn{
+
+    width:100%;
+
+    max-width:300px;
+
+}
+
+
+
+
+/* Section Header */
+
+
+.section-header h2{
+
+    font-size:32px;
+
+}
+
+
+
+.section-header p{
+
+    font-size:15px;
+
+}
+
+
+
+/* Services Cards */
+
+
+.services-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.service-card{
+
+    padding:35px 25px;
+
+}
+
+
+
+.service-card h3{
+
+    font-size:21px;
+
+}
+
+
+
+}
+
+
+
+
+
+/*=========================
+SMALL PHONES
+==========================*/
+
+
+@media(max-width:576px){
+
+
+
+.services-hero{
+
+    min-height:80vh;
+
+}
+
+
+
+.page-hero-content h1{
+
+    font-size:30px;
+
+}
+
+
+
+.page-hero-content p{
+
+    font-size:15px;
+
+}
+
+
+
+.hero-badge{
+
+    font-size:12px;
+
+    padding:8px 15px;
+
+}
+
+
+
+.section-header h2{
+
+    font-size:28px;
+
+}
+
+
+
+.service-card{
+
+    padding:30px 20px;
+
+}
+
+
+
+.service-icon{
+
+    width:60px;
+
+    height:60px;
+
+    font-size:24px;
+
+}
+
+
+
+.service-card h3{
+
+    font-size:20px;
+
+}
+
+
+
+.service-card p{
+
+    font-size:14px;
+
+}
+
+
+
+}
+
+
+
+
+
+/*=========================
+EXTRA SMALL PHONES
+==========================*/
+
+
+@media(max-width:360px){
+
+
+.page-hero-content h1{
+
+    font-size:26px;
+
+}
+
+
+
+.section-header h2{
+
+    font-size:24px;
+
+}
+
+
+.service-card h3{
+
+    font-size:19px;
+
+}
+
+
+}
+/*====================================================
+WHY WORK WITH KENT HOMES RESPONSIVE
+====================================================*/
+
+
+@media(max-width:992px){
+
+.why-wrapper{
+
+grid-template-columns:1fr;
+
+gap:50px;
+
+}
+
+
+}
+
+
+
+@media(max-width:768px){
+
+
+.why-content{
+
+text-align:center;
+
+}
+
+
+.why-content h2{
+
+font-size:32px;
+
+}
+
+
+.why-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.why-card{
+
+padding:30px 25px;
+
+}
+
+
+}
+/*====================================================
+OUR PROCESS RESPONSIVE
+====================================================*/
+
+
+@media(max-width:1200px){
+
+
+.process-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+
+@media(max-width:768px){
+
+
+.process-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.process-card{
+
+padding:35px 25px;
+
+}
+
+
+
+.process-number{
+
+font-size:45px;
+
+}
+
+
+
+.process-icon{
+
+width:65px;
+
+height:65px;
+
+font-size:25px;
+
+}
+
+
+
+.process-card h3{
+
+font-size:21px;
+
+}
+
+
+}
+/*====================================================
+FAQ RESPONSIVE
+====================================================*/
+
+
+@media(max-width:768px){
+
+
+.faq-question{
+
+padding:20px;
+
+font-size:16px;
+
+}
+
+
+
+.faq-answer{
+
+padding:0 20px;
+
+}
+
+
+
+.faq-answer p{
+
+font-size:14px;
+
+}
+
+
+}
+/*====================================================
+SERVICES CTA RESPONSIVE
+====================================================*/
+
+
+@media(max-width:768px){
+
+
+.services-cta{
+
+padding:80px 5%;
+
+}
+
+
+
+.services-cta h2{
+
+font-size:34px;
+
+}
+
+
+
+.services-cta p{
+
+font-size:16px;
+
+}
+
+
+
+.cta-buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+
+
+.cta-buttons .btn{
+
+width:100%;
+
+max-width:300px;
+
+}
+
+
+}
+
+
+
+
+
+@media(max-width:576px){
+
+
+.services-cta h2{
+
+font-size:28px;
+
+}
+
+
+
+.services-cta p{
+
+font-size:15px;
+
+}
+
+
+}
+/*======================================================
+CONTACT PAGE
+Responsive
+======================================================*/
+
+@media (max-width:992px){
+
+.contact-hero{
+    min-height: 70vh;
+    padding: 120px 6% 70px;
+}
+
+.contact-hero h1{
+    font-size: 46px;
+}
+
+.contact-hero p{
+    font-size: 17px;
+}
+
+}
+
+@media (max-width:768px){
+
+.contact-hero{
+    min-height: 65vh;
+    padding: 110px 5% 60px;
+}
+
+.contact-hero h1{
+    font-size: 38px;
+}
+
+.contact-hero p{
+    font-size: 16px;
+}
+
+.hero-buttons{
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-buttons a{
+    width: 240px;
+}
+
+}
+
+@media (max-width:576px){
+
+.contact-hero h1{
+    font-size: 32px;
+}
+
+.contact-hero p{
+    font-size: 15px;
+}
+
+.contact-hero .section-tag{
+    font-size: 12px;
+}
+
+.hero-buttons a{
+    width: 100%;
+    max-width: 260px;
+}
+
+}
+/* Contact Cards */
+
+@media(max-width:992px){
+
+.contact-cards{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-cards{
+    grid-template-columns:1fr;
+}
+
+.contact-card{
+    padding:35px 25px;
+}
+
+.contact-info-section h2{
+    font-size:34px;
+}
+
+}
+/* Contact Form */
+
+@media(max-width:992px){
+
+.contact-wrapper{
+    grid-template-columns:1fr;
+}
+
+.contact-form-card,
+.office-card{
+    padding:35px;
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-form-card h2,
+.office-card h2{
+    font-size:30px;
+}
+
+.contact-form-card,
+.office-card{
+    padding:30px 25px;
+}
+
+}
+/* Contact Map */
+
+@media(max-width:768px){
+
+.map-wrapper iframe{
+    height:350px;
+}
+
+.faq-question{
+    font-size:16px;
+    padding:20px;
+}
+
+.faq-answer p{
+    padding:0 20px 20px;
+}
+
+}
+/*======================================================
+CONTACT CTA RESPONSIVE
+======================================================*/
+
+@media (max-width: 992px){
+
+    .contact-cta{
+        padding:80px 6%;
+    }
+
+    .cta-content h2{
+        font-size:38px;
+    }
+
+    .cta-content p{
+        font-size:16px;
+        max-width:600px;
+    }
+
+}
+
+
+@media (max-width: 768px){
+
+    .contact-cta{
+        padding:70px 5%;
+        text-align:center;
+    }
+
+    .cta-content{
+        max-width:100%;
+    }
+
+    .cta-content h2{
+        font-size:30px;
+        line-height:1.3;
+    }
+
+    .cta-content p{
+        font-size:15px;
+        line-height:1.7;
+    }
+
+
+    .cta-buttons{
+        flex-direction:column;
+        gap:15px;
+        align-items:center;
+    }
+
+
+    .cta-buttons a{
+        width:100%;
+        max-width:280px;
+        text-align:center;
+    }
+
+}
+
+
+@media (max-width: 480px){
+
+    .contact-cta{
+        padding:60px 20px;
+    }
+
+
+    .section-tag{
+        font-size:12px;
+        letter-spacing:1px;
+    }
+
+
+    .cta-content h2{
+        font-size:26px;
+    }
+
+
+    .cta-content p{
+        font-size:14px;
+    }
+
+
+    .cta-buttons a{
+        padding:14px 20px;
+        font-size:14px;
+    }
+
+}
+/*======================================================
+LIST PROPERTY RESPONSIVE
+======================================================*/
+
+@media (max-width:992px){
+
+    .list-property-hero h1{
+        font-size:42px;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-wrapper{
+        padding:35px;
+    }
+}
+
+@media (max-width:768px){
+
+    .list-property-hero{
+        height:70vh;
+    }
+
+    .list-property-hero h1{
+        font-size:34px;
+    }
+
+    .list-property-hero p{
+        font-size:16px;
+    }
+
+    .why-list,
+    .listing-process,
+    .property-submit,
+    .faq-section,
+    .list-cta{
+        padding:70px 0;
+    }
+
+    .list-card,
+    .process-card{
+        padding:30px 20px;
+    }
+
+    .form-wrapper{
+        padding:25px;
+    }
+
+    .faq-question{
+        font-size:16px;
+        padding:18px 20px;
+    }
+
+    .faq-answer p{
+        padding:20px;
+    }
+
+    .list-cta h2{
+        font-size:30px;
+    }
+
+    .cta-buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .cta-buttons .btn{
+        width:100%;
+        max-width:300px;
+    }
+}

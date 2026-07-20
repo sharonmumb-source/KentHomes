@@ -53,15 +53,18 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 
             const icon = menuToggle.querySelector("i");
 
-            icon.classList.remove("fa-times");
-            icon.classList.add("fa-bars");
+            if (icon) {
+
+                icon.classList.remove("fa-times");
+                icon.classList.add("fa-bars");
+
+            }
 
         }
 
     });
 
 });
-
 
 //====================================================
 // STICKY NAVBAR
@@ -115,31 +118,77 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // SCROLL REVEAL ANIMATION
 //====================================================
 
+
 const revealElements = document.querySelectorAll(
-    ".property-card, .feature-card, .about, .step-card, .location-card, .testimonial-card, .office-info, .office-map, .contact-info, .contact-form"
+
+".property-card,\
+.service-card,\
+.why-card,\
+.process-card,\
+.faq-item,\
+.search-card,\
+.properties-hero-content,\
+.about-hero-content,\
+.services-hero-content,\
+.contact-hero-content,\
+.cta-content,\
+.feature-card,\
+.about,\
+.step-card,\
+.location-card,\
+.testimonial-card,\
+.office-info,\
+.office-map,\
+.contact-info,\
+.contact-form,\
+.contact-card,\
+.contact-form-card,\
+.office-card,\
+.map-wrapper"
+
 );
 
-function revealOnScroll() {
 
-    revealElements.forEach(element => {
 
-        const windowHeight = window.innerHeight;
-        const revealTop = element.getBoundingClientRect().top;
-        const revealPoint = 120;
+const revealObserver = new IntersectionObserver((entries)=>{
 
-        if (revealTop < windowHeight - revealPoint) {
 
-            element.classList.add("show");
+    entries.forEach(entry=>{
+
+
+        if(entry.isIntersecting){
+
+
+            entry.target.classList.add("show");
+
+
+            revealObserver.unobserve(entry.target);
+
 
         }
 
+
     });
 
-}
 
-window.addEventListener("scroll", revealOnScroll);
+},{
 
-revealOnScroll();
+    threshold:0.15
+
+});
+
+
+
+revealElements.forEach(element=>{
+
+
+    element.classList.add("reveal");
+
+
+    revealObserver.observe(element);
+
+
+});
 
 
 //====================================================
@@ -220,3 +269,52 @@ window.addEventListener("load", () => {
     document.body.classList.add("loaded");
 
 });
+
+//====================================================
+// FAQ ACCORDION
+//====================================================
+
+
+const faqItems = document.querySelectorAll(".faq-item");
+
+
+if(faqItems.length > 0){
+
+
+    faqItems.forEach(item => {
+
+
+        const question = item.querySelector(".faq-question");
+
+
+        question.addEventListener("click", ()=>{
+
+
+            // Close other FAQs
+
+            faqItems.forEach(otherItem=>{
+
+
+                if(otherItem !== item){
+
+                    otherItem.classList.remove("active");
+
+                }
+
+
+            });
+
+
+
+            // Open selected FAQ
+
+            item.classList.toggle("active");
+
+
+        });
+
+
+    });
+
+
+}

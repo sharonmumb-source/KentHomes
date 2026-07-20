@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kent Homes | Let Us Guide You Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+<!-- ==========================================
+     HEADER
+========================================== -->
+
+<header>
+
+            <nav class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="Kent Homes Logo">
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="properties.html" class="active">Properties</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <!-- Mobile Menu Toggle -->
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="nav-buttons">
+
+            <a href="#" class="list-btn">
+                <i class="fas fa-plus"></i>
+                List Your Property
+            </a>
+
+            <a href="tel:+254750308663" class="call-btn">
+                <i class="fas fa-phone"></i>
+                Call Now
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+<!--======================================
+Properties Hero
+=======================================-->
+
+<section class="properties-hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+
+        <div class="properties-hero-content">
+
+            <span class="hero-badge">
+                <i class="fas fa-building"></i>
+                Premium Property Collection
+            </span>
+
+            <h1>
+                Find Your Perfect Property
+            </h1>
+
+            <p>
+                Browse our carefully selected collection of residential,
+                commercial, and investment properties across Kenya.
+                Whether you're buying your first home, looking for an
+                investment opportunity, or searching for a luxury residence,
+                Kent Homes is here to guide you every step of the way.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#listings" class="btn btn-primary">
+                    Browse Listings
+                </a>
+
+                <a href="contact.html" class="btn btn-outline">
+                    Contact an Agent
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div class="stat">
+                    <h2>500+</h2>
+                    <span>Properties</span>
+                </div>
+
+                <div class="stat">
+                    <h2>1,200+</h2>
+                    <span>Happy Clients</span>
+                </div>
+
+                <div class="stat">
+                    <h2>15+</h2>
+                    <span>Years Experience</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!--======================================================
+PROPERTY SEARCH
+=======================================================-->
+
+<section class="property-search">
+
+    <div class="container">
+
+        <div class="search-card">
+
+            <div class="search-header">
+
+                <span class="search-subtitle">
+                    Find Your Next Home
+                </span>
+
+                <h2>Search Properties</h2>
+
+                <p>
+                    Filter our available listings by status, property type,
+                    location, price range, and bedrooms to find a property
+                    that matches your lifestyle and budget.
+                </p>
+
+            </div>
+
+            <form class="search-form">
+
+                <!-- Property Status -->
+                <div class="form-group">
+
+                    <label for="status">
+                        Property Status
+                    </label>
+
+                    <select id="status">
+
+                        <option value="">Any Status</option>
+                        <option value="sale">For Sale</option>
+                        <option value="rent">For Rent</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Property Type -->
+                <div class="form-group">
+
+                    <label for="type">
+                        Property Type
+                    </label>
+
+                    <select id="type">
+
+                        <option value="">Any Type</option>
+                        <option>Apartment</option>
+                        <option>Maisonette</option>
+                        <option>Villa</option>
+                        <option>Townhouse</option>
+                        <option>Bungalow</option>
+                        <option>Commercial Space</option>
+                        <option>Office</option>
+                        <option>Land</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Location -->
+                <div class="form-group">
+
+                    <label for="location">
+                        Location
+                    </label>
+
+                    <select id="location">
+
+                        <option value="">Any Location</option>
+                        <option>Karen</option>
+                        <option>Kilimani</option>
+                        <option>Kileleshwa</option>
+                        <option>Lavington</option>
+                        <option>Westlands</option>
+                        <option>Runda</option>
+                        <option>Riverside</option>
+                        <option>Parklands</option>
+                        <option>Muthaiga</option>
+                        <option>Ruaka</option>
+                        <option>Syokimau</option>
+                        <option>Kiambu</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Price -->
+                <div class="form-group">
+
+                    <label for="price">
+                        Price Range
+                    </label>
+
+                    <select id="price">
+
+                        <option value="">Any Price</option>
+                        <option>Under KES 10M</option>
+                        <option>KES 10M – 25M</option>
+                        <option>KES 25M – 50M</option>
+                        <option>KES 50M – 100M</option>
+                        <option>Above KES 100M</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Bedrooms -->
+                <div class="form-group">
+
+                    <label for="bedrooms">
+                        Bedrooms
+                    </label>
+
+                    <select id="bedrooms">
+
+                        <option value="">Any</option>
+                        <option>1 Bedroom</option>
+                        <option>2 Bedrooms</option>
+                        <option>3 Bedrooms</option>
+                        <option>4 Bedrooms</option>
+                        <option>5+ Bedrooms</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Search Button -->
+                <div class="search-button">
+
+                    <button type="submit" class="btn btn-primary">
+
+                        <i class="fas fa-search"></i>
+
+                        Search Properties
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+<!--======================================================
+FEATURED PROPERTY LISTINGS
+=======================================================-->
+
+<section class="properties-section" id="listings">
+
+    <div class="section-header">
+
+        <span class="section-subtitle">
+            Our Listings
+        </span>
+
+        <h2>Featured Properties</h2>
+
+        <p>
+            Explore some of our latest residential and commercial
+            properties located in Kenya's most sought-after neighborhoods.
+        </p>
+
+    </div>
+
+    <div class="properties-grid">
+
+        <!-- Property 1 -->
+
+        <div class="property-card featured">
+
+            <div class="property-image">
+
+                <img src="images/property-1.jpg" alt="Luxury Villa Karen">
+
+                <span class="property-badge sale">
+                    For Sale
+                </span>
+
+                <span class="property-featured">
+                    Featured
+                </span>
+
+            </div>
+
+            <div class="property-content">
+
+                <h3>Luxury 5 Bedroom Villa</h3>
+
+               <p class="property-price">
+    KES 65,000,000
+</p>
+
+                <p class="location">
+                    <i class="fas fa-location-dot"></i>
+                    Karen, Nairobi
+                </p>
+
+                <div class="property-features">
+
+                    <span>
+                        <i class="fas fa-bed"></i>
+                        5 Beds
+                    </span>
+
+                    <span>
+                        <i class="fas fa-bath"></i>
+                        6 Baths
+                    </span>
+
+                    <span>
+                        <i class="fas fa-ruler-combined"></i>
+                        620 sqm
+                    </span>
+
+                </div>
+
+                <p>
+                    Elegant family villa with landscaped gardens,
+                    swimming pool, DSQ, and premium finishes.
+                </p>
+
+                <a href="property-details.html" class="btn btn-primary">
+                    View Details
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Property 2 -->
+
+        <div class="property-card">
+
+            <div class="property-image">
+
+                <img src="images/property-2.jpg" alt="Apartment Kilimani">
+
+                <span class="property-badge rent">
+                    For Rent
+                </span>
+
+            </div>
+
+            <div class="property-content">
+
+                <h3>Modern 3 Bedroom Apartment</h3>
+
+<p class="property-price">
+KES 180,000
+</p>
+
+
+
+                <p class="location">
+                    <i class="fas fa-location-dot"></i>
+                    Kilimani, Nairobi
+                </p>
+
+                <div class="property-features">
+
+                    <span><i class="fas fa-bed"></i>3 Beds</span>
+
+                    <span><i class="fas fa-bath"></i>2 Baths</span>
+
+                    <span><i class="fas fa-ruler-combined"></i>210 sqm</span>
+
+                </div>
+
+                <p>
+                    Spacious apartment featuring a gym, rooftop terrace,
+                    backup generator, and 24-hour security.
+                </p>
+
+                <a href="property-details.html" class="btn btn-primary">
+                    View Details
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Property 3 -->
+
+        <div class="property-card">
+
+            <div class="property-image">
+
+                <img src="images/property-3.jpg" alt="Maisonette Westlands">
+
+                <span class="property-badge sale">
+                    For Sale
+                </span>
+
+            </div>
+
+            <div class="property-content">
+
+                <h3>Contemporary 4 Bedroom Maisonette</h3>
+
+<p class="property-price">
+KES 38,500,000
+</p>
+
+
+
+                <p class="location">
+
+                    <i class="fas fa-location-dot"></i>
+
+                    Westlands, Nairobi
+
+                </p>
+
+                <div class="property-features">
+
+                    <span><i class="fas fa-bed"></i>4 Beds</span>
+
+                    <span><i class="fas fa-bath"></i>4 Baths</span>
+
+                    <span><i class="fas fa-ruler-combined"></i>420 sqm</span>
+
+                </div>
+
+                <p>
+
+                    Beautiful home in a secure gated community with
+                    modern finishes and private parking.
+
+                </p>
+
+                <a href="property-details.html" class="btn btn-primary">
+
+                    View Details
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="view-all">
+
+        <a href="#" class="btn btn-secondary">
+
+            View All Listings
+
+        </a>
+
+    </div>
+
+</section>
+<!--======================================================
+ALL AVAILABLE PROPERTIES
+=======================================================-->
+
+<section class="all-properties">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle">
+                Browse More
+            </span>
+
+            <h2>All Available Properties</h2>
+
+            <p>
+                Discover more residential and commercial properties
+                across Kenya's most desirable locations.
+            </p>
+
+        </div>
+
+        <div class="properties-grid">
+
+            <!-- Property 4 -->
+
+            <div class="property-card">
+
+                <div class="property-image">
+
+                    <img src="images/property-4.jpg" alt="Luxury Home Lavington">
+
+                    <span class="property-badge sale">
+                        For Sale
+                    </span>
+
+                </div>
+
+                <div class="property-content">
+
+                    <h3>Elegant Family Home</h3>
+
+                    <p class="property-price">
+                        KES 42,000,000
+                    </p>
+
+                    <p class="location">
+                        <i class="fas fa-location-dot"></i>
+                        Lavington, Nairobi
+                    </p>
+
+                    <div class="property-features">
+
+                        <span><i class="fas fa-bed"></i>4 Beds</span>
+
+                        <span><i class="fas fa-bath"></i>4 Baths</span>
+
+                        <span><i class="fas fa-ruler-combined"></i>480 sqm</span>
+
+                    </div>
+
+                    <p>
+                        Spacious family residence with a landscaped garden,
+                        modern kitchen, and secure parking.
+                    </p>
+
+                    <a href="property-details.html" class="btn btn-primary">
+                        View Details
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Property 5 -->
+
+            <div class="property-card">
+
+                <div class="property-image">
+
+                    <img src="images/property-5.jpg" alt="Runda Villa">
+
+                    <span class="property-badge sale">
+                        For Sale
+                    </span>
+
+                </div>
+
+                <div class="property-content">
+
+                    <h3>Luxury Villa</h3>
+
+                    <p class="property-price">
+                        KES 85,000,000
+                    </p>
+
+                    <p class="location">
+                        <i class="fas fa-location-dot"></i>
+                        Runda, Nairobi
+                    </p>
+
+                    <div class="property-features">
+
+                        <span><i class="fas fa-bed"></i>6 Beds</span>
+
+                        <span><i class="fas fa-bath"></i>6 Baths</span>
+
+                        <span><i class="fas fa-ruler-combined"></i>760 sqm</span>
+
+                    </div>
+
+                    <p>
+                        Exclusive luxury villa with swimming pool,
+                        entertainment area, and premium finishes.
+                    </p>
+
+                    <a href="property-details.html" class="btn btn-primary">
+                        View Details
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Property 6 -->
+
+            <div class="property-card">
+
+                <div class="property-image">
+
+                    <img src="images/property-6.jpg" alt="Apartment Riverside">
+
+                    <span class="property-badge rent">
+                        For Rent
+                    </span>
+
+                </div>
+
+                <div class="property-content">
+
+                    <h3>Executive Apartment</h3>
+
+                    <p class="property-price">
+                        KES 250,000 / Month
+                    </p>
+
+                    <p class="location">
+                        <i class="fas fa-location-dot"></i>
+                        Riverside, Nairobi
+                    </p>
+
+                    <div class="property-features">
+
+                        <span><i class="fas fa-bed"></i>3 Beds</span>
+
+                        <span><i class="fas fa-bath"></i>3 Baths</span>
+
+                        <span><i class="fas fa-ruler-combined"></i>230 sqm</span>
+
+                    </div>
+
+                    <p>
+                        Modern apartment offering city views, gym,
+                        swimming pool, and 24-hour security.
+                    </p>
+
+                    <a href="property-details.html" class="btn btn-primary">
+                        View Details
+                    </a>
+
+                </div>
+
+            </div>
+
+           <!-- Property 7 -->
+
+<div class="property-card">
+
+    <div class="property-image">
+
+        <img src="images/property-7.jpg" alt="Townhouse Kileleshwa">
+
+        <span class="property-badge sale">
+            For Sale
+        </span>
+
+    </div>
+
+    <div class="property-content">
+
+        <h3>Modern Townhouse</h3>
+
+        <p class="property-price">
+            KES 48,500,000
+        </p>
+
+        <p class="location">
+            <i class="fas fa-location-dot"></i>
+            Kileleshwa, Nairobi
+        </p>
+
+        <div class="property-features">
+
+            <span><i class="fas fa-bed"></i>4 Beds</span>
+
+            <span><i class="fas fa-bath"></i>5 Baths</span>
+
+            <span><i class="fas fa-ruler-combined"></i>460 sqm</span>
+
+        </div>
+
+        <p>
+            Stylish townhouse in a secure gated community with modern
+            interiors and private garden.
+        </p>
+
+        <a href="property-details.html" class="btn btn-primary">
+            View Details
+        </a>
+
+    </div>
+
+</div>
+
+<!-- Property 8 -->
+
+<div class="property-card">
+
+    <div class="property-image">
+
+        <img src="images/property-8.jpg" alt="Apartment Parklands">
+
+        <span class="property-badge rent">
+            For Rent
+        </span>
+
+    </div>
+
+    <div class="property-content">
+
+        <h3>Luxury Apartment</h3>
+
+        <p class="property-price">
+            KES 160,000 / Month
+        </p>
+
+        <p class="location">
+            <i class="fas fa-location-dot"></i>
+            Parklands, Nairobi
+        </p>
+
+        <div class="property-features">
+
+            <span><i class="fas fa-bed"></i>2 Beds</span>
+
+            <span><i class="fas fa-bath"></i>2 Baths</span>
+
+            <span><i class="fas fa-ruler-combined"></i>180 sqm</span>
+
+        </div>
+
+        <p>
+            Contemporary apartment with a rooftop lounge,
+            gym, and excellent access to the city.
+        </p>
+
+        <a href="property-details.html" class="btn btn-primary">
+            View Details
+        </a>
+
+    </div>
+
+</div>
+
+<!-- Property 9 -->
+
+<div class="property-card">
+
+    <div class="property-image">
+
+        <img src="images/property-9.jpg" alt="Family Home Syokimau">
+
+        <span class="property-badge sale">
+            For Sale
+        </span>
+
+    </div>
+
+    <div class="property-content">
+
+        <h3>Beautiful Family Home</h3>
+
+        <p class="property-price">
+            KES 23,800,000
+        </p>
+
+        <p class="location">
+            <i class="fas fa-location-dot"></i>
+            Syokimau, Machakos
+        </p>
+
+        <div class="property-features">
+
+            <span><i class="fas fa-bed"></i>4 Beds</span>
+
+            <span><i class="fas fa-bath"></i>3 Baths</span>
+
+            <span><i class="fas fa-ruler-combined"></i>350 sqm</span>
+
+        </div>
+
+        <p>
+            Spacious home ideal for families with a private compound
+            and ample parking.
+        </p>
+
+        <a href="property-details.html" class="btn btn-primary">
+            View Details
+        </a>
+
+    </div>
+
+</div>
+
+<!-- Property 10 -->
+
+<div class="property-card">
+
+    <div class="property-image">
+
+        <img src="images/property-10.jpg" alt="Executive Villa Muthaiga">
+
+        <span class="property-badge sale">
+            For Sale
+        </span>
+
+    </div>
+
+    <div class="property-content">
+
+        <h3>Executive Villa</h3>
+
+        <p class="property-price">
+            KES 125,000,000
+        </p>
+
+        <p class="location">
+            <i class="fas fa-location-dot"></i>
+            Muthaiga, Nairobi
+        </p>
+
+        <div class="property-features">
+
+            <span><i class="fas fa-bed"></i>6 Beds</span>
+
+            <span><i class="fas fa-bath"></i>7 Baths</span>
+
+            <span><i class="fas fa-ruler-combined"></i>950 sqm</span>
+
+        </div>
+
+        <p>
+            Prestigious villa featuring premium finishes,
+            lush gardens, and exceptional privacy.
+        </p>
+
+        <a href="property-details.html" class="btn btn-primary">
+            View Details
+        </a>
+
+    </div>
+
+</div>
+
+<!-- Property 11 -->
+
+<div class="property-card">
+
+    <div class="property-image">
+
+        <img src="images/property-11.jpg" alt="Apartment Ruaka">
+
+        <span class="property-badge rent">
+            For Rent
+        </span>
+
+    </div>
+
+    <div class="property-content">
+
+        <h3>Modern Executive Apartment</h3>
+
+        <p class="property-price">
+            KES 95,000 / Month
+        </p>
+
+        <p class="location">
+            <i class="fas fa-location-dot"></i>
+            Ruaka, Kiambu
+        </p>
+
+        <div class="property-features">
+
+            <span><i class="fas fa-bed"></i>2 Beds</span>
+
+            <span><i class="fas fa-bath"></i>2 Baths</span>
+
+            <span><i class="fas fa-ruler-combined"></i>165 sqm</span>
+
+        </div>
+
+        <p>
+            Bright apartment close to shopping malls,
+            schools, and major road networks.
+        </p>
+
+        <a href="property-details.html" class="btn btn-primary">
+            View Details
+        </a>
+
+    </div>
+
+</div>
+
+<!-- Property 12 -->
+
+<div class="property-card">
+
+    <div class="property-image">
+
+        <img src="images/property-12.jpg" alt="Bungalow Kiambu">
+
+        <span class="property-badge sale">
+            For Sale
+        </span>
+
+    </div>
+
+    <div class="property-content">
+
+        <h3>Elegant Country Bungalow</h3>
+
+        <p class="property-price">
+            KES 28,900,000
+        </p>
+
+        <p class="location">
+            <i class="fas fa-location-dot"></i>
+            Kiambu
+        </p>
+
+        <div class="property-features">
+
+            <span><i class="fas fa-bed"></i>4 Beds</span>
+
+            <span><i class="fas fa-bath"></i>4 Baths</span>
+
+            <span><i class="fas fa-ruler-combined"></i>390 sqm</span>
+
+        </div>
+
+        <p>
+            Charming bungalow set on spacious grounds with a
+            peaceful environment and modern amenities.
+        </p>
+
+        <a href="property-details.html" class="btn btn-primary">
+            View Details
+        </a>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--======================================================
+WHY CHOOSE KENT HOMES
+=======================================================-->
+
+<section class="why-choose">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle">
+                Why Choose Us
+            </span>
+
+            <h2>Why Choose Kent Homes?</h2>
+
+            <p>
+                At Kent Homes, we are committed to making your property journey
+                simple, transparent, and rewarding. From finding your dream home
+                to securing the right investment, our experienced team is here
+                to guide you every step of the way.
+            </p>
+
+        </div>
+
+        <div class="why-grid">
+
+            <!-- Card 1 -->
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-house-circle-check"></i>
+                </div>
+
+                <h3>Verified Properties</h3>
+
+                <p>
+                    We carefully verify every listing to ensure our clients
+                    receive accurate information and genuine property
+                    opportunities.
+                </p>
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+
+                <h3>Professional Guidance</h3>
+
+                <p>
+                    Our experienced property consultants provide expert advice,
+                    helping you make informed real estate decisions with
+                    confidence.
+                </p>
+
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+
+                <h3>Trusted Transactions</h3>
+
+                <p>
+                    We believe in honesty, transparency, and professionalism,
+                    ensuring every transaction is smooth and secure.
+                </p>
+
+            </div>
+
+            <!-- Card 4 -->
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-map-location-dot"></i>
+                </div>
+
+                <h3>Local Market Expertise</h3>
+
+                <p>
+                    With deep knowledge of Kenya's property market, we help
+                    clients discover opportunities in the country's most
+                    desirable locations.
+                </p>
+
+            </div>
+
+            <!-- Card 5 -->
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+
+                <h3>Personalized Service</h3>
+
+                <p>
+                    Every client has unique goals. We take time to understand
+                    your needs and recommend properties that truly fit your
+                    lifestyle and budget.
+                </p>
+
+            </div>
+
+            <!-- Card 6 -->
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+
+                <h3>Smart Investment Advice</h3>
+
+                <p>
+                    Whether you're buying your first home or expanding your
+                    investment portfolio, we help you identify properties with
+                    long-term value and growth potential.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--======================================================
+CALL TO ACTION
+=======================================================-->
+
+<section class="properties-cta">
+
+    <div class="container">
+
+        <div class="cta-content">
+
+            <span class="section-subtitle">
+                Let's Get Started
+            </span>
+
+            <h2>Ready to Find Your Dream Home?</h2>
+
+            <p>
+                Whether you're buying your first home, searching for a luxury
+                residence, investing in real estate, or looking for the perfect
+                rental property, Kent Homes is here to help. Speak with one of
+                our property consultants today and let us guide you every step
+                of the way.
+            </p>
+
+            <div class="cta-buttons">
+
+                <a href="contact.html" class="btn btn-primary">
+                    <i class="fas fa-envelope"></i>
+                    Contact Us
+                </a>
+
+                <a href="https://wa.me/254750308663" class="btn btn-outline" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    WhatsApp Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- About -->
+        <div class="footer-about">
+            <img src="images/logo.png" alt="Kent Homes">
+
+            <p>
+                Kent Homes is committed to helping clients buy, sell, and rent premium properties across Kenya with professionalism and integrity.
+            </p>
+
+            <h4>Let Us Guide You Home.</h4>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-services">
+            <h3>Services</h3>
+            <a href="#">Buy Property</a>
+            <a href="#">Rent Property</a>
+            <a href="#">Property Listing</a>
+            <a href="#">Consultation</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-contact">
+            <h3>Contact</h3>
+
+            <p><i class="fas fa-location-dot"></i> Kilimani, Nairobi</p>
+            <p><i class="fas fa-phone"></i> 0750 308 663</p>
+            <p><i class="fas fa-phone"></i> 0759 798 683</p>
+            <p><i class="fas fa-envelope"></i> kenthomes254@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© <span id="year"></span> Kent Homes. All Rights Reserved. Designed by Mumbi Digital Solutions</p>
+    </div>
+
+</footer>
+
+    <script src="js/script.js"></script>
+<!-- ==========================
+     FLOATING WHATSAPP
+========================== -->
+<div class="whatsapp-container">
+
+    <span class="whatsapp-text">
+        Chat with Kent Homes
+    </span>
+
+    <a href="https://wa.me/254750308663?text=Hello%20Kent%20Homes,%20I'm%20interested%20in%20your%20properties."
+       class="whatsapp-btn"
+       target="_blank">
+
+        <i class="fab fa-whatsapp"></i>
+
+    </a>
+
+</div>
+<div class="back-top">
+    <i class="fas fa-arrow-up"></i>
+</div>
+</body>
+</html>
